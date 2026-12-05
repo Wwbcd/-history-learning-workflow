@@ -1,8 +1,9 @@
 {
   "version": "1.1.0-rc.1",
   "base_skill_version": "1.0.0",
+  "author": "Wwbcd",
+  "license": "MIT",
+  "repository": "https://github.com/Wwbcd/-history-learning-workflow",
   "public_release": false,
-  "license_status": "awaiting author selection",
-  "authors_status": "awaiting public attribution",
   "skill_core_identical_to_approved": true
 }
