@@ -1,0 +1,4 @@
+interface:
+  display_name: "历史情境学习工作流"
+  short_description: "把有来源的历史材料转为学习者主动判断、核查和修订的情境任务与网页样板"
+  default_prompt: "使用 $history-learning-workflow，依据我提供的史料与受众，制作一个保留学习者判断和材料边界的最小历史情境学习网页。"
